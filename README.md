@@ -1,4 +1,4 @@
-# 🇮🇳 Pan-India Sales Analytics Engine & Real-Time Fintech Ledger
+# In PAN-INDIA Sales Analytics Engine & Real-Time Fintech Ledger
 
 [![Next.js](https://img.shields.io/badge/Next.js-15.5-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.1-blue?style=flat-square&logo=react)](https://react.dev/)
